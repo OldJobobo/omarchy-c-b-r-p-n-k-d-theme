@@ -1,0 +1,147 @@
+# C B R P N K D — Brutalist Industrial Chassis Shell
+# Theme-only visual treatment. shell.json remains user-owned.
+
+[bar]
+background = "#130e07"
+background-alpha = 0.97
+text = "#e7d5b9"
+active = "#4fc292"
+scale-with-font = true
+size-horizontal = 27
+size-vertical = 29
+
+[hyprland]
+active-border = "#329975 #4fc292 #e0a05f 45deg"
+active-border-foreground = "#4fc292 #ffe0a2 45deg"
+
+[controls]
+normal-color = "#e7d5b9"
+normal-fill-alpha = 0.03
+normal-border = "#656b5b"
+normal-border-width = 1
+normal-border-alpha = 0.62
+hover-cursor-color = "#ffe0a2"
+hover-cursor-fill-alpha = 0.10
+hover-cursor-border = "#e0a05f"
+hover-cursor-border-width = 2
+hover-cursor-border-alpha = 0.90
+focus-color = "#ffe0a2"
+focus-fill-alpha = 0.12
+focus-border = "hyprland.active-border"
+focus-border-width = 2
+focus-border-alpha = 1.0
+selected-color = "#4fc292"
+selected-fill-alpha = 0.18
+selected-border = "#ffe0a2"
+selected-border-width = 2
+selected-border-alpha = 0.85
+pressed-color = "#090703"
+pressed-fill-alpha = 1.0
+selection-fill-alpha = 0.40
+
+[spacing]
+scale = 0.94
+scale-with-font = true
+control-height = 28
+popup-row-height = 30
+panel-gap = 10
+panel-padding = 14
+popup-padding = 12
+
+[font]
+base-size = 12
+caption = 10
+body-small = 11
+body = 12
+subtitle = 13
+heading = 15
+
+[popups]
+background = "#1e170d"
+background-alpha = 0.98
+text = "#e7d5b9"
+border = "#329975"
+border-alpha = 0.95
+border-width = 2
+
+[tooltip]
+background = "#1e170d"
+background-alpha = 0.99
+text = "#e7d5b9"
+border = "#656b5b"
+border-alpha = 0.92
+
+[notifications]
+background = "#1e170d"
+background-alpha = 0.98
+text = "#e7d5b9"
+border = "#e0a05f"
+border-alpha = 0.96
+border-width = 2
+countdown = "#4fc292"
+
+[launcher]
+background = "#1e170d"
+background-alpha = 0.97
+text = "#e7d5b9"
+border = "#4fc292"
+border-alpha = 0.98
+border-width = 2
+scrim = "#130e07"
+scrim-alpha = 0.34
+selected-background = "#4fc292"
+selected-background-alpha = 1.0
+selected-text = "#130e07"
+selected-border = "#ffe0a2"
+selected-border-alpha = 0.85
+selected-border-width = 2
+
+[menu]
+background = "#1e170d"
+background-alpha = 0.98
+text = "#e7d5b9"
+border = "#4fc292"
+border-alpha = 0.98
+border-width = 2
+scrim = "#130e07"
+scrim-alpha = 0.34
+selected-background = "#4fc292"
+selected-background-alpha = 1.0
+selected-text = "#130e07"
+selected-border = "#ffe0a2"
+selected-border-alpha = 0.85
+selected-border-width = 2
+
+[polkit]
+background = "#1e170d"
+background-alpha = 0.99
+text = "#e7d5b9"
+text-error = "#f37565"
+border = "#e0a05f"
+border-error = "#f37565"
+border-alpha = 1.0
+scrim = "#130e07"
+scrim-alpha = 0.40
+accent = "#4fc292"
+
+[lock]
+background = "#1e170d"
+background-alpha = 0.96
+text = "#e7d5b9"
+placeholder = "#a89a84"
+text-error = "#f37565"
+border = "#656b5b"
+border-active = "hyprland.active-border"
+border-error = "#f37565"
+border-alpha = 1.0
+selection = "#4fc292"
+selection-alpha = 0.50
+
+[image-picker]
+scrim = "#130e07"
+scrim-alpha = 0.34
+text = "#e7d5b9"
+selected-border = "#4fc292"
+selected-border-alpha = 1.0
+unselected-border = "#656b5b"
+unselected-border-alpha = 0.72

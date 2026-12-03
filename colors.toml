@@ -1,0 +1,72 @@
+# C B R P N K D — Omarchy 4.5+ palette
+# Brutalist Analog-Industrial Cyberpunk (OldJobobo)
+# Canonical Omarchy 4.5+ semantic palette; mirrored 1:1 in c-b-r-p-n-k-d-base24.yaml.
+
+mode = "dark"
+
+accent = "#329975"
+active_border_color = "#4fc292"
+active_tab_background = "#2c2317"
+cursor = "#ffe0a2"
+foreground = "#e7d5b9"
+background = "#130e07"
+selection_foreground = "#130e07"
+selection_background = "#4fc292"
+
+# Native Hyprland window borders (rendered by Omarchy's hyprland.lua.tpl)
+hyprland_active_border = "rgb(329975) rgb(4fc292) rgb(e0a05f) 45deg"
+hyprland_inactive_border = "#656b5b"
+
+# Explicit ANSI compatibility mirrors
+color0 = "#130e07"
+color1 = "#c25247"
+color2 = "#648863"
+color3 = "#e0a05f"
+color4 = "#329975"
+color5 = "#958394"
+color6 = "#3a7f84"
+color7 = "#e7d5b9"
+color8 = "#656b5b"
+color9 = "#f37565"
+color10 = "#7fad75"
+color11 = "#f2c27e"
+color12 = "#4fc292"
+color13 = "#b7a4b7"
+color14 = "#5aa5aa"
+color15 = "#ffe0a2"
+
+# Neutral ramp (base00-base07, base10-base11)
+bg = "#130e07"
+dark_bg = "#0e0b05"
+darker_bg = "#090703"
+lighter_bg = "#1e170d"
+dark_background = "#0e0b05"
+darker_background = "#090703"
+lighter_background = "#1e170d"
+selection = "#2c2317"
+muted = "#656b5b"
+dark_fg = "#a89a84"
+fg = "#e7d5b9"
+light_fg = "#f3e6ce"
+bright_fg = "#ffe0a2"
+dark_foreground = "#a89a84"
+light_foreground = "#f3e6ce"
+bright_foreground = "#ffe0a2"
+
+# Industrial telemetry accents (base08-base0F)
+red = "#c25247"
+orange = "#e08a4f"
+yellow = "#e0a05f"
+green = "#648863"
+cyan = "#3a7f84"
+blue = "#329975"
+magenta = "#958394"
+brown = "#8a6540"
+
+# Bright ANSI companions (base12-base17)
+bright_red = "#f37565"
+bright_yellow = "#f2c27e"
+bright_green = "#7fad75"
+bright_cyan = "#5aa5aa"
+bright_blue = "#4fc292"
+bright_magenta = "#b7a4b7"

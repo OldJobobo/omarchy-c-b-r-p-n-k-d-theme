@@ -1,0 +1,36 @@
+system: "base24"
+name: "C B R P N K D"
+slug: "c-b-r-p-n-k-d"
+author: "OldJobobo"
+variant: "dark"
+
+palette:
+  # --- espresso carbon / bone stencil ramp ---
+  base00: "#130E07" # Carbon Oil       - default background
+  base01: "#1E170D" # Anodized Chassis - lighter background
+  base02: "#2C2317" # Inset Housing    - selection / raised surface
+  base03: "#656B5B" # Oxidized Stencil - comments / seams
+  base04: "#A89A84" # Weathered Tape   - dark foreground
+  base05: "#E7D5B9" # Bone Parchment   - default foreground
+  base06: "#F3E6CE" # Stencil Stock    - light foreground
+  base07: "#FFE0A2" # Sodium Amber     - brightest foreground
+
+  # --- brutalist industrial telemetry accents ---
+  base08: "#C25247" # Signal Rust      - red / error
+  base09: "#E08A4F" # Warning Ochre    - orange / hazard
+  base0A: "#E0A05F" # Amber Placard    - yellow / warning
+  base0B: "#648863" # Olive Chassis    - green / nominal
+  base0C: "#3A7F84" # Deep Oxide Teal  - cyan / coolant
+  base0D: "#329975" # Verdigris Oxide  - blue / primary accent
+  base0E: "#958394" # Ash Mauve        - purple / secondary syntax
+  base0F: "#8A6540" # Raw Copper       - brown / bus rail
+
+  # --- base24 extension ---
+  base10: "#0E0B05" # Deep Sump        - darker background
+  base11: "#090703" # Void Carbon      - darkest background
+  base12: "#F37565" # Live Rust        - bright red
+  base13: "#F2C27E" # Lit Placard      - bright yellow
+  base14: "#7FAD75" # Lit Olive        - bright green
+  base15: "#5AA5AA" # Lit Oxide Teal   - bright cyan
+  base16: "#4FC292" # Lit Verdigris    - bright blue / focus
+  base17: "#B7A4B7" # Pale Mauve       - bright purple
